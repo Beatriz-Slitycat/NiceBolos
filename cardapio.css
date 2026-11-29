@@ -164,7 +164,7 @@ body {
 
 .produto>h1 {
     text-align: center;
-    text-decoration: underline;
+    text-decoration: none;
     color: white;
     margin: 0;
     grid-row: 2;
@@ -192,6 +192,7 @@ body {
     width: 50%;
     height: fit-content;
     grid-row: 4;
+    
 }
 
 .qtdade>input[type="button"] {
