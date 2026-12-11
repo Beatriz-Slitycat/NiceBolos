@@ -362,3 +362,88 @@ body {
     font-size: xxx-large;
     color: white;
 }
+/*deixar as letras do paragrafo maior pra eu enxergar*/
+.texto-destaque {
+  font-size: 1.20rem;
+}
+
+/*card redondo estiloso*/
+#slgC, #dcsC, #blsC {
+  background-color: #fffafa;
+  border: 1px solid #f2e1e5;
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 6px 15px rgba(107, 29, 47, 0.06);
+  transition: transform 0.3s ease;
+}
+
+#slgC:hover, #dcsC:hover, #blsC:hover {
+  transform: translateY(-5px);
+}
+
+/*cor das letras salgados, doce, bolo */
+#slgC h2, #dcsC h2, #blsC h2 {
+  color: #6b1d2f;
+  margin-bottom: 10px;
+}
+
+.icone {
+  font-size: 35px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.linha-tempo {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/*linha entre os numeros */
+.linha-tempo::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: 15%;
+  right: 15%;
+  border-top: 2px dashed #d4a3ae;
+  z-index: 1;
+}
+
+.passo-item {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+  padding: 0 15px;
+}
+
+.bolinha {
+  width: 45px;
+  height: 45px;
+  background-color: #6b1d2f;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0 auto 15px auto;
+  border: 4px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(107, 29, 47, 0.2);
+}
+
+
+/* a linha de baixo e em cima da frase final */
+.frase-final {
+  color: #000;
+  margin-top: 35px;
+  padding: 15px;
+  border-top: 2px solid #f2e1e5;
+  border-bottom: 2px solid #6b1d2f;
+  display: inline-block;
+}
+
+
