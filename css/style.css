@@ -215,6 +215,60 @@ body {
     border-radius: 20px;
 }
 
+#pedido {
+    width: min(90%, 700px);
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 24px;
+    color: #69142f;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgb(105 20 47 / 15%);
+}
+
+#pedido h1 {
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+#carrinho-itens {
+    padding: 20px;
+    background-color: #fff5f8;
+    border-radius: 14px;
+}
+
+#card-message {
+    margin: 0;
+    text-align: center;
+}
+
+#lista-carrinho > div {
+    padding: 12px 0;
+    border-bottom: 1px solid #ebb1c3;
+}
+
+#valor {
+    margin: 20px 0;
+    font-weight: bold;
+    text-align: right;
+}
+
+#finalizar {
+    display: block;
+    margin-left: auto;
+    padding: 10px 18px;
+    color: #fff;
+    background-color: #69142f;
+    border: 0;
+    border-radius: 20px;
+    font: inherit;
+}
+
+#finalizar:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
 .produtosNone {
     display: none;
 }

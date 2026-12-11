@@ -54,15 +54,19 @@ function renderizaTipo() {
         const botao = document.createElement("button");
         botao.type = "button";
         botao.textContent = "Adicionar ao carrinho";
-        botao.addEventListener("click", () => addCarrinho(item));
+        botao.addEventListener("click", () => {
+            const quantidade = Number.parseInt(text.value, 10) || 0;
+            if (quantidade > 0) {
+                addCarrinho({ ...item, quantidade });
+            }
+        });
 
         produto.appendChild(botao);
-        document.getElementById(tipo.toLowerCase()).appendChild(produto);
 
         function addCarrinho(produto) {
             const itemExistente = carrinho.find(item => item.id === produto.id);
             if (itemExistente) {
-                itemExistente.quantidade++;
+                itemExistente.quantidade += produto.quantidade;
             } else {
                 carrinho.push({ ...produto });
             }
@@ -112,9 +116,9 @@ function quantidadeAlterada(event) {
 }
 
 
-for (let n of document.getElementById("tipo").childNodes) {
-    n.addEventListener("click", tipoClick)
-}
+document.querySelectorAll("#tipo input").forEach(botao => {
+    botao.addEventListener("click", tipoClick)
+})
 
 obterCardapio().then(renderizaTipo).catch(error => console.error("Não foi possível carregar o cardápio.", error))
 
@@ -149,15 +153,33 @@ function renderizarCarrinho() {
                 </div>
                 <div class="flex items-center space-x-2">
                     <span>R$ ${(item.preco * item.quantidade).toFixed(2)}</span>
-                    <button onclick="removerItem(${item.id})">&times;</button>
                 </div>
             `;
+            const botaoRemover = document.createElement('button');
+            botaoRemover.textContent = '×';
+            botaoRemover.className = 'bg-red-500 text-white px-2 py-1 rounded';
+            botaoRemover.addEventListener('click', () => removerDoCarrinho(item.id));
+            itemDiv.lastElementChild.appendChild(botaoRemover);
             cartContainer.appendChild(itemDiv);
         });
     }
+
+    const total = carrinho.reduce((acc, item) => acc + (item.preco * item.quantidade), 0);
+    valorTotal.textContent = ` Total: R$ ${total.toFixed(2)}`
 }
 
 
-function removerDoCarrinho(produto) {
+function removerDoCarrinho(produtoId) {
+    const itemIndex = carrinho.findIndex(item => item.id === produtoId);
+    if (itemIndex > -1) {
+        const item = carrinho[itemIndex];
+        if(item.quantidade > 1){
+            item.quantidade--;
+        }else{
+            carrinho.splice(itemIndex, 1);
+        }
+    }
 
+
+    renderizarCarrinho();
 }
