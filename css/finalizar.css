@@ -1,0 +1,62 @@
+#dados,#verificacao{
+    padding: 20px;
+}
+
+#dados > h1, #verificacao > h1{
+    color: #69142f;
+    font-family: 'Anton SC',sans-serif;
+    font-weight: 1;
+}
+#codigoForm > h2{
+    width: 250px;
+}
+
+#numeroForm{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#numeroForm > div > label{
+    font-family: 'Anton SC',sans-serif;
+    font-weight: 1;
+    font-size: xx-large;
+    display: block;
+}
+
+#numeroForm,#verificacao > form{
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+#numeroForm > div > input[type="text"],#numeroForm > div > input[type="tel"]{
+    border : solid 3px;
+    font-size: large;
+}
+
+#cooldown{
+    font-size: x-large;
+}
+#cooldown > input{
+    font-size: x-large;
+    background-color: transparent;
+    border: none;
+}
+
+#engrenagemBox{
+    display: flex;
+    align-items: center;
+}
+
+#feedback{
+    color: #69142f;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+#feedback > h1{
+    font-family: 'Anton SC',sans-serif;
+    font-weight: 1;
+}

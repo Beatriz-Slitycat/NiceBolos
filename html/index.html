@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nice Bolos</title>
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cardapio.css">
+    <link rel="stylesheet" href="../css/finalizar.css">
+    <link rel="stylesheet" href="../css/engrenagem.css">
+    <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.15.0/styles/themes/default.css"/>
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Anton+SC&display=swap" rel="stylesheet">
     <link rel="icon" href="../imagens/logo.jpg">
     <link href="https://googleapis.com" rel="stylesheet">
@@ -13,6 +17,7 @@
 </head>
 
 <!--        Inicio Barra de menu superior       -->
+
 <body>
     <div id="menu">
         <div id="esquerda">
@@ -20,137 +25,184 @@
             <h1 id="nice">Nice Bolos</h1>
         </div>
         <div id="direita">
-            <input id="home" type="button" value="HOME">
-            <input id="carrinho" type="image" src="../imagens/Carrinho.png">
+            <input id="paginaSeletor" type="button" value="CARDÁPIO">
+            <input id="carrinhoBotao" type="image" src="../imagens/Carrinho.png">
         </div>
     </div>
-<!--        Fim barra de menu superior      -->
-
-<!--        Inicio do banner        -->
-    <div id="apresentacao">
-        <div id="txtA">
-            <h1 id="msg">Nice Bolos</h1><br>
-            <h2 id="msg2">Transformando momentos em doce lembranças!</h2><br>
-        </div>
-    
-
-<!--        inicio Carrossel        -->
-<div class="carrossel">
-  <img class="slide active" src="../imagens/testeDC1.jpg" alt="Foto 1">
-  <img class="slide" src="../imagens/testeDC2.jpeg" alt="Foto 2">
-  <img class="slide" src="../imagens/testeDC3.jpg" alt="Foto 3">
-
-  <div class="dots">
-    <button class="dot active" onclick="irPara(0)"></button>
-    <button class="dot" onclick="irPara(1)"></button>
-    <button class="dot" onclick="irPara(2)"></button>
-  </div>
-</div>
+    <!--        Fim barra de menu superior      -->
 
 
-<!--        Js do carrosel      -->
-   <script>
-  let atual = 0;
-  const slides = document.querySelectorAll('.slide');
-  const dots = document.querySelectorAll('.dot');
+    <div id="home">
+        <!--        Inicio do banner        -->
+        <div id="apresentacao">
+            <div id="txtA">
+                <h1 id="msg">Nice Bolos</h1><br>
+                <h2 id="msg2">Transformando momentos em doce lembranças!</h2><br>
+            </div>
+            <div class="carrossel">
+                <img class="slide active" src="../imagens/testeDC1.jpg" alt="Foto 1">
+                <img class="slide" src="../imagens/testeDC2.jpeg" alt="Foto 2">
+                <img class="slide" src="../imagens/testeDC3.jpg" alt="Foto 3">
 
-  function irPara(n) {
-    atual = (n + slides.length) % slides.length;
-    slides.forEach((s, i) => s.classList.toggle('active', i === atual));
-    dots.forEach((d, i) => d.classList.toggle('active', i === atual));
-  }
-
-  const mudar = (dir) => irPara(atual + dir);
-  setInterval(() => mudar(1), 3000);
-</script>
-
-</div>
-<!--Fim carrossel-->
-
-<!--            Fim do banner               -->
-
-<!--        Inicio do banner explicação         -->
-<main class="container-principal">
-
-  <section id="explicacao" class="secao-mesa">
-    <h1>O QUE CABE NUMA BOA MESA?</h1>
-    <div id="conteudo">
-      <div id="slgC">
-        <h2>SALGADOS</h2>
-        <p class="texto-destaque">Quentinhos, crocantes e no ponto. Bons para o lanche ou para encher a mesa da festa.</p>
-      </div>
-      <div id="dcsC">
-        <h2>DOCES</h2>
-        <p class="texto-destaque">Brigadeiro, brownie e torta: para fechar a refeição ou para ser a refeição.</p>
-      </div>
-      <div id="blsC">
-        <h2>BOLOS</h2>
-        <p class="texto-destaque">Massa fofinha e recheio generoso. Também sob encomenda para aniversários.</p>
-      </div>
-    </div>
-  </section>
-
-<section id="cmpedir">
-  <h1>COMO PEDIR</h1>
-  <div id="cmpdirpassos" class="linha-tempo">
-    <div class="passo-item">
-      <div class="bolinha">1</div>
-      <p class="texto-destaque">ESCOLHA SEUS ITENS NO CARDÁPIO</p>
-    </div>
-    <div class="passo-item">
-      <div class="bolinha">2</div>
-      <p class="texto-destaque">CONFIRME SEU NOME E WHATSAPP</p>
-    </div>
-    <div class="passo-item">
-      <div class="bolinha">3</div>
-      <p class="texto-destaque">RECEBA UM RESUMO DO PEDIDO NO WHATSAPP</p>
-    </div>
-  </div>
-  <h2 class="frase-final">Qualquer dia vira festa com um bolo na mesa.</h2>
-</section>
-
-</main>
-
-<!--        Fim do banner explicação        -->
-
-<!--        mudar para tela de cardapio-->
-    <div id="Tela_cardapio" style="display: none;">
-    <div id="tipo">
-        <input type="button" value="Salgados">
-        <input type="button" value="Bolos">
-        <input type="button" value="Doces">
-    </div>
-    <div id="salgados" class="produtos">
-        <div id="produtoGenerico" class="produto" style="display: none">
-            <img src="">
-            <h1></h1>
-            <h2></h2>
-            <div class="qtdade">
-                <input type="button" value="-">
-                <input type="text">
-                <input type="button" value="+">
+                <div class="dots">
+                    <button class="dot active" onclick="irPara(0)"></button>
+                    <button class="dot" onclick="irPara(1)"></button>
+                    <button class="dot" onclick="irPara(2)"></button>
+                </div>
             </div>
         </div>
-    </div>
-    <div id="doces" class="produtosNone"></div>
-    <div id="bolos" class="produtosNone"></div>
-    <img class="footer" src="../imagens/footer.png">
+        <!--            Fim do banner               -->
 
-    <div class="lg:col-span-1">
+        <!--        Inicio do banner explicação         -->
+        <main class="container-principal">
+            <section id="explicacao" class="secao-mesa">
+                <h1>O QUE CABE NUMA BOA MESA?</h1>
+                <div id="conteudo">
+                    <div id="slgC">
+                        <h2>SALGADOS</h2>
+                        <p class="texto-destaque">Quentinhos, crocantes e no ponto. Bons para o lanche ou para encher a
+                            mesa da festa.</p>
+                    </div>
+                    <div id="dcsC">
+                        <h2>DOCES</h2>
+                        <p class="texto-destaque">Brigadeiro, brownie e torta: para fechar a refeição ou para ser a
+                            refeição.</p>
+                    </div>
+                    <div id="blsC">
+                        <h2>BOLOS</h2>
+                        <p class="texto-destaque">Massa fofinha e recheio generoso. Também sob encomenda para
+                            aniversários.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cmpedir">
+                <h1>COMO PEDIR</h1>
+                <div id="cmpdirpassos" class="linha-tempo">
+                    <div class="passo-item">
+                        <div class="bolinha">1</div>
+                        <p class="texto-destaque">ESCOLHA SEUS ITENS NO CARDÁPIO</p>
+                    </div>
+                    <div class="passo-item">
+                        <div class="bolinha">2</div>
+                        <p class="texto-destaque">CONFIRME SEU NOME E WHATSAPP</p>
+                    </div>
+                    <div class="passo-item">
+                        <div class="bolinha">3</div>
+                        <p class="texto-destaque">RECEBA UM RESUMO DO PEDIDO NO WHATSAPP</p>
+                    </div>
+                </div>
+                <h2 class="frase-final">Qualquer dia vira festa com um bolo na mesa.</h2>
+            </section>
+        </main>
+    </div>
+
+    <!--        Fim do banner explicação        -->
+
+    <!--        mudar para tela de cardapio-->
+    <div id="telaCardapio" style="display: none;">
+        <div id="tipo">
+            <input type="button" value="Salgados">
+            <input type="button" value="Bolos">
+            <input type="button" value="Doces">
+        </div>
+        <div id="salgados" class="produtos">
+            <div id="produtoGenerico" class="produto" style="display: none">
+                <img src="">
+                <h1></h1>
+                <h2></h2>
+                <div class="qtdade">
+                    <input type="button" value="-">
+                    <input type="text">
+                    <input type="button" value="+">
+                </div>
+            </div>
+        </div>
+        <div id="doces" class="produtosNone"></div>
+        <div id="bolos" class="produtosNone"></div>
+        <img class="footer" src="../imagens/footer.png">
+    </div>
+    <div class="lg:col-span-1 carrinho" style="display: none;">
         <div>
             <h1>Seu pedido</h1>
-            <div id="carrinho-itens" >
-                <p id="card-message" > Seu carrinho está vazio!</p>
+            <div id="logado" style="display: none;">
+                <h2>Telefone:</h2>
+                <input type="button" class="botao" id="sair" value="Sair">
+            </div>
+            <div id="carrinho-itens">
+                <p id="card-message"> Seu carrinho está vazio!</p>
                 <div id="lista-carrinho"></div>
                 <p id="valor">total: R$ 0,00</p>
                 <button id="finalizar" disabled>Finalizar Compra</button>
-
-                <script src="carrinho.js"></script>
             </div>
         </div>
     </div>
+    <div id="finalizarDiv" style="display: none;">
+        <div id="dados">
+            <h1>Insira seus dados</h1>
+            <form id="numeroForm">
+                <div>
+                    <label for="nome">Nome</label>
+                    <input id="nome" type="text" name="nome" required>
+                </div>
+                <div>
+                    <label for="telefone">Numero do Whatsapp</label>
+                    <input id="telefone" type="tel" name="telefone" pattern="\+55 \(\d\d\) \d\d\d\d\d-\d\d\d\d" required>
+                </div>
+                <div id="engrenagemBox">
+                    <input type="submit" value="Continuar" class="botao">
+                    <div class="engrenagem" id="engrenagemDados" style="display: none;">
+                        <div class="ldio-freyurszfti">
+                            <div>
+                                <div></div><div></div><div></div><div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="feedbackDados" style="display: none;">
+                    <h1></h1>
+                    <h2></h2>
+                </div>
+
+            </form>
+        </div>
+        <div id="verificacao" style="display: none;">
+            <h1 id="verificacao">Verificação</h1>
+            <form id="codigoForm">
+                <h2 id="enviamos">Enviamos um codigo no seu WhatsApp, insira ele no campo abaixo</h2>
+                <wa-otp-input length="4" size="l" name="otp"></wa-otp-input>
+                <div id="cooldown">
+                    <span>60</span>
+                    <input type="button" value="Enviar novamente" disabled>
+                </div>
+                <h2 style="display: none;">Codigo errado</h2>
+                <div id="engrenagemBox">
+                    <input type="submit" value="Enviar" id="enviaCodigo" class="botao">
+                    <div class="engrenagem" id="engrenagemCodigo" style="display: none;">
+                        <div class="ldio-freyurszfti">
+                            <div>
+                                <div></div><div></div><div></div><div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 id="erro" style="display: none;">Codigo errado</h2>
+            </form>
+        </div>
+        <div id="resultado">
+            <div id="feedback" style="display: none;">
+                <h1>Sucesso!</h1>
+                <h2>Pedido enviado no seu WhatsApp, continue por la!</h2>
+            </div>
+        </div>
     </div>
 </body>
-<script src="cardapio.js"></script>
+<script src="/js/cardapio.js"></script>
+<script src="/js/carrossel.js"></script>
+<script src="/js/main.js"></script>
+<script src="/js/finalizador.js"></script>
+<script type="module">import 'https://ka-f.webawesome.com/webawesome@3.15.0/components/otp-input/otp-input.js';</script>
 </main>
+
 </html>

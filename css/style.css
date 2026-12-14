@@ -1,10 +1,15 @@
+html{
+    scrollbar-color: #69142f #1f0a0a;
+    overflow-x: hidden;
+}
 body {
     display: grid;
     grid-template-rows: min-content min-content 1fr;
-    background-color: #ebb1c3;
     margin: 0px;
-    min-height: 100vh;
+    height: 100vh;
+    overflow-y: scroll;
     overflow-x: hidden;
+    background-color: #ebb1c3;
 }
 
 /*      Barra de menu Superior      */
@@ -47,7 +52,7 @@ body {
     display: flex;
 }
 
-#home {
+#paginaSeletor {
     font-size: large;
     font-family: "Anton SC", sans-serif;
     color: white;
@@ -195,227 +200,6 @@ body {
     font-size: medium;
 }
 
-#tipo {
-    display: flex;
-    justify-content: center;
-    gap: 4vw;
-    padding: 20px;
-    box-sizing: border-box;
-    width: 100vw;
-}
-
-#tipo > input {
-    width: 250px;
-    font-size: x-large;
-    font-family: "Anton SC", sans-serif;
-    font-weight: 400;
-    color: white;
-    background-color: #69142f;
-    border: none;
-    border-radius: 20px;
-}
-
-#pedido {
-    width: min(90%, 700px);
-    box-sizing: border-box;
-    margin: 40px auto;
-    padding: 24px;
-    color: #69142f;
-    background-color: #fff;
-    border-radius: 20px;
-    box-shadow: 0 8px 24px rgb(105 20 47 / 15%);
-}
-
-#pedido h1 {
-    margin: 0 0 20px;
-    text-align: center;
-}
-
-#carrinho-itens {
-    padding: 20px;
-    background-color: #fff5f8;
-    border-radius: 14px;
-}
-
-#card-message {
-    margin: 0;
-    text-align: center;
-}
-
-#lista-carrinho > div {
-    padding: 12px 0;
-    border-bottom: 1px solid #ebb1c3;
-}
-
-#valor {
-    margin: 20px 0;
-    font-weight: bold;
-    text-align: right;
-}
-
-#finalizar {
-    display: block;
-    margin-left: auto;
-    padding: 10px 18px;
-    color: #fff;
-    background-color: #69142f;
-    border: 0;
-    border-radius: 20px;
-    font: inherit;
-}
-
-#finalizar:disabled {
-    cursor: not-allowed;
-    opacity: 0.55;
-}
-
-.produtosNone {
-    display: none;
-}
-
-.produtos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 50px;
-    height: 100%;
-    overflow-y: scroll;
-    scrollbar-color: #69142f #1f0a0a;
-    box-sizing: border-box;
-    padding: 2%;
-}
-
-.produto {
-    display: grid;
-    grid-template-rows: 203px 3fr 3fr;
-    justify-items: center;
-    height: 400px;
-    width: 340px;
-    background-color: #f39f90;
-    border-radius: 15%;
-    color: white;
-}
-
-.produto > img {
-    grid-row: 1;
-    height: 100%;
-    width: 340px;
-    border-radius: 15%;
-}
-
-.produto > h1 {
-    text-align: center;
-    text-decoration: none;
-    color: white;
-    margin: 0;
-    grid-row: 2;
-}
-
-.produto > h2 {
-    color: #69142f;
-    margin: 0;
-    grid-row: 3;
-}
-
-.footer {
-    z-index: -1;
-    position: absolute;
-    bottom: 0;
-    width: 100vw;
-}
-
-.qtdade {
-    display: flex;
-    justify-content: space-between;
-    padding: 10px;
-    border-radius: 50px;
-    background-color: #1f0a0a;
-    width: 50%;
-    height: fit-content;
-    grid-row: 4;
-}
-
-.qtdade > input[type="button"] {
-    background-color: #69142f;
-    border: none;
-    border-radius: 100%;
-    color: white;
-    font-size: large;
-}
-
-.qtdade > input[type="text"] {
-    width: 20px;
-    color: white;
-    background-color: transparent;
-    border: none;
-    font-size: large;
-}
-
-#enviar,
-#continuar {
-    width: 250px;
-    font-size: xx-large;
-    color: white;
-    background-color: #69142f;
-    border: none;
-    border-radius: 20px;
-}
-
-#fog {
-    display: none;
-    position: absolute;
-    top: 0px;
-    background-color: rgb(0 0 0 / 0.5);
-    height: 100vh;
-    width: 100vw;
-}
-
-#popup {
-    display: none;
-    position: absolute;
-    box-sizing: border-box;
-    left: 25%;
-    bottom: 15%;
-    color: white;
-    background-color: #f39f90;
-    border-radius: 10%;
-    padding: 5%;
-    height: 70vh;
-    width: 50vw;
-}
-
-#confirmaForm {
-    height: 80%;
-}
-
-#campos > label {
-    font-size: xx-large;
-}
-
-#campos {
-    height: 80%;
-}
-
-#fechar {
-    position: absolute;
-    top: 3%;
-    right: 5%;
-    background-color: red;
-    color: white;
-    border-style: none;
-    border-radius: 40%;
-}
-
-#tel {
-    color: white;
-    background-color: #69142f;
-    font-size: 3vw;
-    width: 100%;
-}
-
-#confirmacao {
-    font-size: xxx-large;
-    color: white;
-}
 /*deixar as letras do paragrafo maior pra eu enxergar*/
 .texto-destaque {
   font-size: 1.20rem;
