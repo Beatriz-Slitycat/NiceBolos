@@ -284,4 +284,51 @@ body {
   display: inline-block;
 }
 
+/** responsividade para telefone */
+@media (max-width: 700px) {
+  #apresentacao {
+    flex-direction: column;
+    padding: 48px 16px;
+    gap: 24px;
+  }
 
+  #txtA {
+    max-width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  #msg {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+  }
+
+  .carrossel {
+    width: 100%;
+  }
+
+  .slide {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  #explicacao {
+    padding: 32px 16px;
+  }
+
+  #conteudo,
+  #cmpdirpassos {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #slgC,
+  #dcsC,
+  #blsC {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .linha-tempo::before {
+    display: none;
+  }
+}

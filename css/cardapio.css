@@ -44,7 +44,10 @@
 }
 
 #carrinho-itens {
-    padding: 20px;
+    box-sizing: border-box;
+    width: 92%;
+    margin: 0 auto;
+    padding: 16px 20px;
     background-color: #fff5f8;
     border-radius: 14px;
 }
@@ -183,4 +186,34 @@
 
 #confirmaForm {
     height: 80%;
+}
+
+/** responsividade para telefone */
+@media (max-width: 700px) {
+  #tipo {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  #tipo > input {
+    width: 100%;
+    max-width: 300px;
+    min-height: 48px;
+  }
+
+  .produtos {
+    justify-content: center;
+  }
+
+  .produto {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .produto > img {
+    width: 100%;
+  }
 }

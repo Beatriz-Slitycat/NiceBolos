@@ -175,7 +175,7 @@ if(document.cookie.includes("chave")){
         let index = split.findIndex(cookie => cookie.includes("telefone"))
         let logado = document.getElementById("logado")
         logado.removeAttribute("style")
-        logado.querySelector("h2").textContent = "T" + split[index].slice(1)
+        logado.querySelector("h2").textContent =  split[index].slice(1)
         telefone = split[index].slice(10)
         chave = index?split[0].slice(6):split[1].slice(6)
         console.log(telefone)

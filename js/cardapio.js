@@ -1,4 +1,4 @@
-const APIURL = ""
+const APIURL = "http://nicebolos.mateusrocha.dpdns.org"
 let tipo = "Salgados"
 let comanda = {}
 let carrinho = [];
