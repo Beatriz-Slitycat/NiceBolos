@@ -54,6 +54,9 @@
     padding: 20px;
     background-color: white;
     border-radius: 20px;
+    width: min(90%, 600px);
+    margin: 40px auto;
+    text-align: center;
 }
 
 #feedback > h1{
