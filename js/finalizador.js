@@ -170,14 +170,38 @@ function mascaraTelefone(e) {
     input.value = formatted;
 }
 
-if(document.cookie.includes("chave")){
-        let split = document.cookie.split(";")
-        let index = split.findIndex(cookie => cookie.includes("telefone"))
-        let logado = document.getElementById("logado")
-        logado.removeAttribute("style")
-        logado.querySelector("h2").textContent = "T" + split[index].slice(2)
-        telefone = split[index].slice(10)
-        chave = index?split[0].slice(6):split[1].slice(6)
-        console.log(telefone)
-        console.log(chave)
+function formatarTelefoneExibicao(valor) {
+    const digitos = valor.replace(/\D/g, "")
+    const numero = digitos.startsWith("55") && (digitos.length === 12 || digitos.length === 13)
+        ? digitos.slice(2)
+        : digitos
+
+    if (numero.length === 11) {
+        return `+55 (${numero.slice(0, 2)}) ${numero.slice(2, 7)}-${numero.slice(7)}`
+    }
+
+    if (numero.length === 10) {
+        return `+55 (${numero.slice(0, 2)}) ${numero.slice(2, 6)}-${numero.slice(6)}`
+    }
+
+    return valor
+}
+
+const cookies = document.cookie.split(";").map(cookie => cookie.trim())
+const telefoneCookie = cookies.find(cookie => cookie.startsWith("telefone="))
+const chaveCookie = cookies.find(cookie => cookie.startsWith("chave="))
+
+if (chaveCookie) {
+    const logado = document.getElementById("logado")
+    logado.removeAttribute("style")
+
+    if (telefoneCookie) {
+        telefone = telefoneCookie.slice("telefone=".length)
+        logado.querySelector("h2").textContent =
+            `Telefone: ${formatarTelefoneExibicao(telefone)}`
+    }
+
+    chave = chaveCookie.slice("chave=".length)
+    console.log(telefone)
+    console.log(chave)
 }

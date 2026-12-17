@@ -17,8 +17,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
-    padding-left: 20px;
+    padding: 12px 24px;
     height: fit-content;
     width: 100%;
     box-sizing: border-box;
@@ -42,7 +41,7 @@ body {
     text-align: center;
     text-shadow: 2px 2px 4px #1f0a0a;
     font-family: "Alex Brush", cursive;
-    font-size: xx-large;
+    font-size: 32px;
     margin: 0px;
 }
 
@@ -53,11 +52,16 @@ body {
 }
 
 #paginaSeletor {
-    font-size: large;
+    font-size: 21px;
     font-family: "Anton SC", sans-serif;
     color: white;
     background-color: transparent;
     border: none;
+}
+
+#carrinhoBotao {
+    width: 38px;
+    height: 38px;
 }
 
 /*      Fim barra de menu Superior      */
@@ -72,7 +76,7 @@ body {
     flex-direction: row;
     background-color: #f7e4d7;
     margin-top: -20px;
-    padding: 80px 10%;
+    padding: 88px 10%;
     gap: 60px;
 }
 
@@ -93,7 +97,7 @@ body {
 
 #msg {
     font-family: "Alex Brush", cursive;
-    font-size: 75px;
+    font-size: 82px;
     line-height: 1.1;
     color: #69142f;
     text-shadow: 2px 2px 4px rgba(31, 10, 10, 0.3);
@@ -101,7 +105,7 @@ body {
 
 #msg2 {
     font-family: 'Times New Roman', Times, serif;
-    font-size: 20px;
+    font-size: 22px;
     color: #5c192d;
     text-shadow: none;
 }

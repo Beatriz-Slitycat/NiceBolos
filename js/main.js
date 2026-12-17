@@ -28,13 +28,22 @@ function alternarCarrinho(){
     if(!carrinhoVisivel){
         document.getElementById("telaCardapio").style.display = "none"
         document.getElementById("home").style.display = "none"
-        carrinhoDiv.style.display = "contents"
+        carrinhoDiv.style.display = "block"
+        document.body.style.height = "auto"
+        document.body.style.overflowY = "auto"
+        document.body.style.overflowX = "hidden"
         carrinhoVisivel = true
     }else{
         if(pagina === "CARDAPIO") document.getElementById("telaCardapio").style.display = "contents"
         else document.getElementById("home").style.display = "contents"
         carrinhoDiv.style.display = "none"
         carrinhoVisivel = false
+        if(pagina === "CARDAPIO"){
+            document.body.style.height = "100vh"
+            document.body.style.overflow = "hidden"
+        }else{
+            document.body.removeAttribute("style")
+        }
         document.getElementById("dados").removeAttribute("display")
         document.getElementById("finalizarDiv").style.display = "none"
         document.getElementById("feedback").style.display = "none"

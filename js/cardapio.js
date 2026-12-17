@@ -21,7 +21,7 @@ function renderizaTipo() {
         let h1 = document.createElement("h1")
         h1.textContent = v
         let h2 = document.createElement("h2")
-        h2.textContent = "Preço:" + cardapio.Cardapio[tipo][v]["preco"] + "R$"
+        h2.textContent = "Preço: R$ " + cardapio.Cardapio[tipo][v]["preco"]
         let qtdade = document.createElement("div")
         qtdade.setAttribute("class", "qtdade")
         let menos = document.createElement("input")
