@@ -1,5 +1,16 @@
 #telaCardapio {
-    background-color: #ebb1c3;
+    position: relative;
+}
+
+#fundoCardapio {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    pointer-events: none;
 }
 
 #tipo {
@@ -9,7 +20,9 @@
     padding: 20px;
     box-sizing: border-box;
     width: 100vw;
-    background-color: #ebb1c3;
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
 }
 
 #tipo > input {
@@ -106,23 +119,23 @@
     gap: 24px;
     margin-bottom: 8px;
     text-align: center;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "Anton SC", sans-serif;
 }
 
 #logado > h2 {
     display: block;
     margin: 0;
-    font-family: "Times New Roman", Times, serif !important;
+    font-family: "Anton SC", sans-serif !important;
     font-size: 1.5em;
-    font-weight: bold !important;
+    font-weight: 400 !important;
 }
 
 #sair {
     width: 76px;
     height: 34px;
     font-size: 18px;
-    font-family: "Times New Roman", Times, serif !important;
-    font-weight: bold !important;
+    font-family: "Anton SC", sans-serif !important;
+    font-weight: 400 !important;
 }
 
 .produtosNone {
@@ -137,11 +150,13 @@
     gap: 50px;
     min-height: 0;
     height: 100%;
-    background-color: #ebb1c3;
+    background-color: transparent;
     overflow-y: scroll;
     scrollbar-color: #69142f #1f0a0a;
     box-sizing: border-box;
     padding: 2%;
+    position: relative;
+    z-index: 1;
 }
 
 .produto {
@@ -185,30 +200,39 @@
 
 .qtdade {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    padding: 10px;
+    box-sizing: border-box;
+    padding: 6px;
     border-radius: 50px;
     background-color: #1f0a0a;
     width: 50%;
-    height: fit-content;
+    min-height: 42px;
     grid-row: 4;
     transform: translateY(-20px);
 }
 
 .qtdade > input[type="button"] {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+    padding: 0;
     background-color: #69142f;
     border: none;
-    border-radius: 100%;
+    border-radius: 50%;
     color: white;
-    font-size: large;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
 }
 
 .qtdade > input[type="text"] {
-    width: 20px;
+    width: 30px;
+    text-align: center;
     color: white;
     background-color: transparent;
     border: none;
-    font-size: large;
+    font-size: 18px;
 }
 
 .botao{
